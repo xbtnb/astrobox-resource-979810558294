@@ -1,0 +1,68 @@
+{
+  "item": {
+    "id": "979810558294",
+    "restype": "watchface",
+    "name": "像素火影",
+    "description": "像素火影是一款像素格斗游戏，支持单人 AI 对战和手环蓝牙联机\n设备|支持固件\n小米手环10|3.1.26、3.1.28、3.1.33\n小米手环11|4.100.139、4.100.155、4.100.179\n小米手环9Pro|3.1.190\n小米手环10Pro|3.101.043（ 支持双指触控）",
+    "preview": [
+      "media/77195.png",
+      "media/77196.png",
+      "media/77202.png",
+      "media/77200.png",
+      "media/77198.png",
+      "media/77201.png",
+      "media/77199.png",
+      "media/77208.jpg"
+    ],
+    "icon": "media/77194.png",
+    "cover": "media/77192.jpg",
+    "author": [
+      {
+        "name": "18501",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "演示视频",
+      "url": "https://bili2233.cn/T3jsKGX",
+      "icon": "facebook-logo"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/像素火影-小米手环10-1.0.0-r29.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/像素火影-小米手环10-1.0.0-r29.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/像素火影-小米手环10Pro-1.0.0-r29.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/像素火影-小米手环11-1.0.0-r29.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/像素火影-小米手环11-1.0.0-r29.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/像素火影-小米手环9Pro-1.0.0-r29.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
